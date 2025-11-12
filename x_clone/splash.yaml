@@ -1,0 +1,26 @@
+flutter_native_splash:
+  color: "#ffffff" # Background color
+  image: assets/images/twitter_logo.png # Your splash image path
+
+  # Optional: different colors for dark mode
+  color_dark: "#000000"
+  image_dark: assets/images/twitter_logo.png
+
+  # Android specific
+  android: true
+  android_gravity: center # ADD THIS - centers the image
+  android_12:
+    image: assets/images/twitter_logo.png
+    color: "#ffffff"
+    image_dark: assets/images/twitter_logo.png
+    color_dark: "#000000"
+
+  # iOS specific
+  ios: true
+  ios_content_mode: center # ADD THIS - options: center, scaleAspectFit, scaleAspectFill
+
+  # Web specific (optional)
+  web: false
+
+  # IMPORTANT: Add fullscreen to avoid status bar issues
+  fullscreen: true
